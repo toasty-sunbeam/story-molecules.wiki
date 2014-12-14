@@ -1,0 +1,1 @@
+To start a local HTTP server for debugging, switch to the project's working directory and type `http-server -a localhost`. (Set this up on your machine with `npm install http-server -g`.)
