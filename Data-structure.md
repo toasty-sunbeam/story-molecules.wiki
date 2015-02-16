@@ -10,6 +10,6 @@
 			When an object is thus deleted, its serial# will not be reused.
 	container1 object, container2 object, etc.
 
-save() just stores the registry object. Future versions will transmit this to a server and receive a storage URL in response.
+`save()` just stores the registry object. Future versions will transmit this to a server and receive a storage URL in response.
 
-load() erases all existing cells and containers, overwrites the old registry object, then recreates the cells and containers sequentially.
+`load()` erases all existing cells and containers, overwrites the old registry object, then recreates the cells and containers sequentially.
